@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: gateway
+server:
+  port: 8080
+
+services:
+  test1: http://localhost:8082
+  test2: http://localhost:8083
+
+jwt:
+  secret: wgfug47y7y2ughkegrjhgoiuytrrtddufgugugit7ttgfghjgkuhkugjyftydytdjhgjhfjf
